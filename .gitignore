@@ -1,0 +1,20 @@
+# Secrets — never commit
+keys.yaml
+keys.yml
+keys.json
+*.key
+.env
+
+# Run artifacts
+*.log
+*.out
+*.bak
+dryrun*
+fullrun*
+*_result.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+work/
+/tmp/subhunter/

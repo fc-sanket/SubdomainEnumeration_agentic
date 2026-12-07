@@ -1,0 +1,14 @@
+.git
+.gitignore
+__pycache__
+**/__pycache__
+*.pyc
+*.log
+*.bak
+keys.yaml
+.env
+REPORT.md
+*_result.json
+dryrun*
+fullrun*
+tests
